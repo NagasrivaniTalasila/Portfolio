@@ -3,7 +3,7 @@
 
 ### Software Java Developer | Spring Boot | Angular
 
-I’m a Software Developer with nearly 3 years of experience building web applications using Java, Spring Boot, Angular, and SQL.
+I’m a Software Developer with 3 years of experience building web applications using Java, Spring Boot, Angular, and SQL.
 
 I enjoy developing practical solutions, integrating APIs, working with databases, and continuously improving my technical skills.
 
